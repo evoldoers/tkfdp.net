@@ -8,7 +8,7 @@ to the custom domain <https://tkfdp.net>.
 - `index.html` — the landing page
 - `style.css` — site styling
 - `supplement.pdf` — copy of the latest supplement PDF (built from
-  [`evoldoers/tkfdp:math-paper/supplement.tex`](https://github.com/evoldoers/tkfdp/tree/main/math-paper))
+  [`evoldoers/tkf-dp:math-paper/supplement.tex`](https://github.com/evoldoers/tkf-dp/tree/main/math-paper))
 - `CNAME` — GitHub Pages custom-domain marker
 
 > **Note:** the browsable LaTeX→HTML rendering of the supplement (the old
